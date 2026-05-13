@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modular Typography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-header-inner">
+            <div class="site-name">Zach Bryan</div>
+            <nav class="nav-home">
+                <a class="back-btn" href="index.html">Home</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="project-page">
+        <h1 class="project-title">Modular Typography: Crack</h1>
+
+        <section class="type-tester" aria-label="Preview the CRACK typeface" style="--crack-font-size: 48px;">
+            <p class="type-tester-hint">Type in the box below. Use the slider to change the size.</p>
+            <div class="type-tester-controls">
+                <label class="type-tester-label" for="crack-size">Font size</label>
+                <input type="range" id="crack-size" class="type-tester-slider" min="16" max="120" value="48">
+                <span class="type-tester-size-value" id="crack-size-value">48px</span>
+            </div>
+            <textarea id="crack-input" class="type-tester-input" rows="4" placeholder="Type here to preview CRACK…">CRACK</textarea>
+        </section>
+
+        <section class="project-display">
+            <div class="image-row">
+                <div class="image-card">
+                    <img src="images/crack.jpg" alt="Crack typography image">
+                </div>
+                <div class="image-card">
+                    <img src="images/words.jpg" alt="Words typography image">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
